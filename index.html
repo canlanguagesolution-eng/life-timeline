@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="由 22 歲走到 80 歲，在六個人生階段作出理財抉擇。適合 HKDSE 企會財課堂。">
+  <meta name="theme-color" content="#173a32">
+  <title>人生時間軸｜80 歲生活水平大挑戰</title>
+  <style>
+    /* Tailwind CSS v3.4.17 utilities (MIT). */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0
+    }
+    .absolute {
+      position: absolute
+    }
+    .relative {
+      position: relative
+    }
+    .isolate {
+      isolation: isolate
+    }
+    .mt-1 {
+      margin-top: 0.25rem
+    }
+    .mt-3 {
+      margin-top: 0.75rem
+    }
+    .block {
+      display: block
+    }
+    .inline {
+      display: inline
+    }
+    .flex {
+      display: flex
+    }
+    .grid {
+      display: grid
+    }
+    .hidden {
+      display: none
+    }
+    .flex-wrap {
+      flex-wrap: wrap
+    }
+    .items-center {
+      align-items: center
+    }
+    .justify-between {
+      justify-content: space-between
+    }
+    .gap-2 {
+      gap: 0.5rem
+    }
+    .border {
+      border-width: 1px
+    }
+    .text-xl {
+      font-size: 1.25rem;
+      line-height: 1.75rem
+    }
+    .font-bold {
+      font-weight: 700
+    }
+    .outline {
+      outline-style: solid
+    }
+    .filter {
+      filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+    }
+    .transition {
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms
+    }
+    :root {
+      color-scheme: light;
+      --ink: #162e28;
+      --muted: #4b6259;
+      --paper: #f5f8f3;
+      --line: #d9e5d9;
+      --green: #235740;
+      --lime: #dff4a3;
+      --rise: #e5f3dc;
+      --amber: #fff0d2;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 system-ui, "PingFang HK", "Microsoft JhengHei", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    [hidden] { display: none !important; }
+    :is(h1, h2, h3, p, ul, ol) { margin: 0; }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button:not(:disabled), summary, label:has(input) { cursor: pointer; }
+    button:disabled { cursor: default; }
+    :focus-visible { outline: 3px solid #237451; outline-offset: 4px; }
+    .shell { width: min(100% - 40px, 1100px); margin-inline: auto; }
+    .mast { background: #173a32; color: #f7fff4; }
+    .mast-inner { min-height: 68px; display: flex; gap: 14px; justify-content: space-between; align-items: center; }
+    .brand { display: flex; gap: 10px; align-items: center; font-weight: 850; letter-spacing: .04em; }
+    .brand-mark { display: grid; width: 34px; height: 34px; place-items: center; background: var(--lime); color: #173a32; border-radius: 9px; }
+    .course { color: #daeadf; font-size: .875rem; font-weight: 650; text-align: right; }
+    main { padding-block: 30px 48px; }
+    .page-title { font-size: clamp(1.65rem, 4.2vw, 2.7rem); font-weight: 900; line-height: 1.18; letter-spacing: -.04em; }
+    .page-sub { color: var(--muted); margin-top: 7px; }
+    .rail { list-style: none; padding: 0; margin-block: 22px; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 5px; }
+    .rail li { border-top: 4px solid var(--line); padding: 7px 7px 0; color: var(--muted); font-size: .875rem; line-height: 1.35; }
+    .rail .current { border-color: #307353; color: #174e34; font-weight: 850; }
+    .rail .passed { border-color: #a5bf80; }
+    .rail-age { display: block; margin-bottom: 2px; font-variant-numeric: tabular-nums; font-weight: 800; }
+    .stage { min-height: 157px; display: grid; grid-template-columns: minmax(0,1fr) minmax(130px,29%); align-items: stretch; border-radius: 22px; overflow: hidden; background: #deebca; }
+    .stage-copy { padding: 23px 27px; align-self: center; }
+    .tag { display: inline-flex; align-items: center; gap: 6px; color: #2a5743; font-size: .875rem; font-weight: 850; }
+    .stage h2 { font-size: clamp(1.4rem,3.6vw,2.15rem); line-height: 1.2; margin-block: 5px 7px; font-weight: 900; }
+    .stage p { max-width: 58ch; color: #284837; }
+    .age-art { position: relative; display: grid; place-content: center; isolation: isolate; min-height: 100%; text-align: center; }
+    .age-art::before,.age-art::after { content: ""; position: absolute; border: 1px solid #63905765; width: 178px; height: 178px; border-radius: 50%; inset: 50% auto auto 50%; translate: -50% -50%; z-index: -1; }
+    .age-art::after { width: 214px; height: 214px; }
+    .age-num { font-size: clamp(3.25rem,8vw,5.6rem); line-height: .95; color: #284d37; font-weight: 900; letter-spacing: -.07em; font-variant-numeric: tabular-nums; }
+    .age-unit { font-size: 1rem; font-weight: 800; margin-top: 4px; }
+    .board { display: grid; grid-template: "play side" auto / minmax(0,1fr) minmax(248px,31%); gap: 19px; margin-top: 18px; align-items: start; }
+    .play { grid-area: play; min-width: 0; }
+    .side { grid-area: side; display: grid; gap: 12px; }
+    .panel { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+    .start-panel { max-width: 34rem; }
+    .name-label { display: block; margin-bottom: 6px; font-weight: 800; }
+    .name-field { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid #9db7a5; border-radius: 10px; background: white; color: var(--ink); font: inherit; }
+    .name-error { color: #684408; }
+    .start-panel .hint { margin-bottom: 13px; }
+    .stage .player-name { margin-bottom: 6px; font-size: .875rem; font-weight: 800; overflow-wrap: anywhere; }
+    .panel h3, .report h3 { font-size: 1.14rem; line-height: 1.35; font-weight: 850; }
+    .side h3 { font-size: 1rem; }
+    .muted { color: var(--muted); }
+    .small { font-size: .875rem; }
+    .history, .report-list, .quiz { margin-top: 16px; }
+    .stat-row { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; margin-top: 11px; }
+    .stat-row strong { font-weight: 880; font-variant-numeric: tabular-nums; }
+    .meter { grid-column: 1 / -1; height: 8px; border-radius: 10px; overflow: hidden; background: #edf1eb; }
+    .meter span { display: block; height: 100%; border-radius: inherit; background: var(--meter,#478363); transition: width .35s ease; }
+    .stock-note { margin-top: 13px; padding-top: 10px; border-top: 1px solid var(--line); }
+    .counters { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .count { border-radius: 13px; background: #edf5e7; color: #2b4d36; padding: 9px 11px; min-width: 0; }
+    .count b { display: block; font-size: 1.55rem; font-weight: 900; line-height: 1.15; font-variant-numeric: tabular-nums; }
+    .count small { font-size: .83rem; font-weight: 750; }
+    .hint { margin-top: 12px; }
+    .choice-card { margin-top: 14px; min-height: 142px; border: 1px solid #c7dfc8; border-radius: 15px; padding: 18px; background: #f2f8ee; display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 13px; align-content: center; align-items: start; }
+    .choice-icon, .event-icon { display: grid; place-items: center; width: 47px; height: 47px; border-radius: 12px; background: #e1efd9; font-size: 1.5rem; }
+    .choice-card h3 { font-size: clamp(1.2rem,3vw,1.55rem); margin-bottom: 5px; }
+    .card-position { color: var(--muted); font-size: .875rem; font-weight: 750; }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 13px; }
+    .actions > .btn { flex: 1 1 126px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 7px; min-height: 44px; padding: 9px 15px; border: 1px solid #9db7a5; border-radius: 11px; background: #fff; font-weight: 800; text-align: center; line-height: 1.35; transition: background-color .12s, border-color .12s; }
+    .btn:hover:not(:disabled) { background: #ebf3e7; }
+    .btn.primary { background: var(--green); border-color: var(--green); color: #fff; }
+    .btn.primary:hover { background: #184733; }
+    .btn.power { color: #33421a; border-color: #a0b96b; background: var(--lime); }
+    .btn.power:hover:not(:disabled) { background: #cde88a; }
+    .btn:disabled { opacity: .55; }
+    .power-wrap { margin-top: 12px; }
+    .power-wrap .small { margin-top: 5px; }
+    .feedback { margin-top: 13px; border-radius: 10px; font-size: .925rem; }
+    .feedback:not(:empty) { padding: 10px 12px; background: #eef5eb; }
+    .feedback.warn:not(:empty) { background: var(--amber); color: #684408; }
+    details { border: 1px solid var(--line); border-radius: 12px; background: white; }
+    details + details { margin-top: 8px; }
+    summary { font-weight: 800; padding: 10px 12px; }
+    .details-body { padding: 0 13px 13px; }
+    .details-body p + p { margin-top: 7px; }
+    .review-items { list-style: none; padding: 0; margin-top: 6px; }
+    .review-items li { margin-top: 6px; }
+    .review-items b { color: var(--green); }
+    .event { border-radius: 14px; background: #eef5e8; padding: 15px; margin-block: 12px; }
+    .event.shock { background: var(--amber); }
+    .event h3 { margin-bottom: 5px; }
+    .event p + p { margin-top: 6px; }
+    .result-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; margin-top: 16px; align-items: start; }
+    .result-grid .panel { min-width: 0; }
+    .final-stats { margin-top: 10px; }
+    .report-score { color: var(--green); font-weight: 900; }
+    .quiz-item { margin: 14px 0 0; border: 0; padding: 0; min-width: 0; }
+    .quiz-item legend { font-weight: 800; padding: 0; }
+    .quiz-option { display: flex; align-items: baseline; gap: 8px; min-height: 40px; padding: 7px 5px; }
+    .quiz-option input { accent-color: var(--green); flex: none; }
+    .quiz-result:not(:empty) { padding: 6px 9px; border-radius: 8px; background: #edf5e7; }
+    .quiz-result.wrong { background: var(--amber); }
+    .foot { margin-top: 20px; color: var(--muted); font-size: .875rem; }
+    dialog { color: var(--ink); width: min(620px,100% - 24px); max-height: 90vh; padding: 20px; border: 1px solid var(--line); border-radius: 17px; overflow: auto; }
+    dialog::backdrop { background: #122d23ac; }
+    .modal-stack { display: grid; gap: 7px; margin-block: 13px; }
+    .pick { width: 100%; text-align: left; display: grid; grid-template-columns: 29px minmax(0,1fr); gap: 8px; align-items: baseline; background: #f4f9f0; border: 1px solid var(--line); border-radius: 9px; padding: 9px 11px; min-height: 44px; }
+    .pick:hover:not(:disabled) { border-color: #4f8861; background: #e9f4e4; }
+    .pick:disabled { opacity: .6; cursor: default; }
+    .pick b { display: block; }
+    .risk-detail { border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; display: flex; align-items: center; gap: 10px; min-height: 44px; }
+    .risk-detail:has(input:checked) { border-color: #508364; background: #ebf6e7; }
+    .risk-detail input { flex: none; accent-color: var(--green); }
+    .risk-detail b { display: block; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; clip: rect(0,0,0,0); overflow: hidden; white-space: nowrap; border: 0; }
+    @media (max-width: 730px) {
+      .shell { width: min(100% - 28px,1100px); }
+      .board { grid-template: "side" auto "play" auto / minmax(0,1fr); gap: 12px; }
+      .side { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); align-items: stretch; }
+      .side .panel { padding: 12px; }
+      .side .counters { grid-template-columns: 1fr; gap: 5px; }
+      .side .count { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; padding: 5px 7px; }
+      .side .count b { font-size: 1.24rem; }
+      .result-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 500px) {
+      main { padding-top: 18px; }
+      .mast-inner { min-height: 54px; }
+      .brand-mark { width: 28px; height: 28px; }
+      .rail { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px 4px; margin-block: 13px; }
+      .rail li { font-size: .81rem; padding-inline: 3px; }
+      .rail-age { display: inline; }
+      .stage { grid-template-columns: minmax(0,1fr) 74px; border-radius: 16px; min-height: 0; }
+      .stage-copy { padding: 14px 0 14px 14px; }
+      .stage p { font-size: .9rem; }
+      .age-num { font-size: 2.45rem; }
+      .age-art::before { width: 76px; height: 76px; }
+      .age-art::after { width: 107px; height: 107px; }
+      .panel { padding: 14px; }
+      .side { gap: 7px; }
+      .side .panel { padding: 9px; }
+      .side .count small { font-size: .77rem; }
+      .side .stat-row { font-size: .83rem; margin-top: 6px; }
+      .side .hint, .side .stock-note { font-size: .76rem; }
+      .choice-card { grid-template-columns: 37px minmax(0,1fr); padding: 12px; gap: 9px; min-height: 125px; }
+      .choice-icon { width: 37px; height: 37px; font-size: 1.25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">◴</span>人生時間軸</div>
+      <div class="course">HKDSE 企會財</div>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <h1 class="page-title" tabindex="-1">80 歲生活水平大挑戰</h1>
+    <p class="page-sub">不同人生階段的財務需要 · 約 5–8 分鐘</p>
+    <nav aria-label="人生階段進度"><ol class="rail" id="timeline"></ol></nav>
+    <div id="game"></div>
+    <footer class="foot">課堂模擬。選擇次數、代幣及指標分數為遊戲數值。</footer>
+    <noscript><p>請在瀏覽器啟用 JavaScript 開始遊戲。</p></noscript>
+  </main>
+  <dialog id="choice-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+
+  <script>
+  'use strict';
+
+  const STAGES = [
+    {
+      age: 22, name: '年青未婚', short: '年青未婚',
+      cards: {
+        study: { icon: '🎓', name: '預留進修費用', life: 5, earnPlanning: true },
+        wedding: { icon: '💍', name: '為結婚而儲蓄', life: 5 },
+        familyCover: { icon: '🛡️', name: '購買人壽保險', protect: 12 },
+        ownMedical: { icon: '🩺', name: '為自己購買醫療保險', protect: 10, why: '醫療保險可分擔受保開支，也要衡量情境已有的保障和近期目標。' },
+        youngMortgage: { icon: '🏠', name: '償還住宅按揭貸款', life: 7 },
+        saveEarly: { icon: '🏦', name: '為退休而儲蓄', invest: 3, why: '及早儲蓄可延長累積退休資金的時間，仍要先照顧題目交代的近期需要。' },
+        earlyCash: { icon: '👛', name: '預留應急現金', cash: 3, why: '備用現金有助應付臨時開支，也要為已知的需要安排預算。' },
+        tax: { icon: '🧾', name: '預留薪俸稅', life: 2, why: '如有應繳稅款，可預留相應款項。題目亦已交代供養及醫療保障的需要。' },
+        luxury: { icon: '🛍️', name: '大幅增加非必要消費', fit: 'trap', life: -4, why: '額外消費會擠壓已有用途的預算。' },
+        estateEarly: { icon: '📜', name: '把大部分積蓄用於遺產策劃', fit: 'trap', life: -3, why: '把大部分預算用於遺產策劃，會延誤情境中的近期目標。' },
+      },
+      scenarios: [
+        {
+          id: 'study-wedding',
+          scene: '你剛開始全職工作，獲夜間文憑課程取錄，首期學費須於三個月內繳付。你和伴侶亦計劃兩年後結婚。',
+          priorities: {
+            study: '以便繳付文憑課程學費。',
+            wedding: '在未來兩年逐步儲起婚禮開支。',
+          },
+          otherCards: ['ownMedical', 'saveEarly', 'earlyCash', 'luxury', 'estateEarly'],
+          events: ['tuition', 'wedding'],
+        },
+        {
+          id: 'support-mother',
+          scene: '你每月給已退休的母親家用，這筆款項是她的主要生活費來源。你的僱主提供門診津貼，住院費則須自行承擔。',
+          priorities: {
+            familyCover: '若你身故，人壽保障可減輕母親失去家用來源的財務負擔。',
+            ownMedical: '分擔你日後受保的住院費用。',
+          },
+          otherCards: ['saveEarly', 'earlyCash', 'luxury', 'estateEarly', 'tax'],
+          events: ['youngHospital'],
+        },
+        {
+          id: 'young-flat',
+          scene: '你剛購入一個小型住宅單位，下月開始供樓。你也計劃明年報考專業資格，須繳交課程及考試費用。',
+          priorities: {
+            youngMortgage: '為下月開始的按揭貸款預留每月供款。',
+            study: '以便在明年報名前儲足專業課程及考試費。',
+          },
+          otherCards: ['ownMedical', 'saveEarly', 'earlyCash', 'luxury', 'estateEarly'],
+          events: ['youngMortgage', 'exam'],
+        },
+      ],
+    },
+    {
+      age: 29, name: '新婚', short: '新婚',
+      cards: {
+        deposit: { icon: '🏠', name: '為住宅單位的首期儲蓄', life: 7 },
+        spouseCover: { icon: '🛡️', name: '為主要收入者購買人壽保險', protect: 14, why: '人壽保障可分擔主要收入者身故帶來的財務負擔，所需保障視乎家庭對該份收入的依賴。' },
+        marriedLoan: { icon: '🧾', name: '償還裝修貸款', life: 7 },
+        studyMarried: { icon: '🎓', name: '預留進修費用', life: 5, earnPlanning: true },
+        marriedMedical: { icon: '🩺', name: '購買醫療保險', protect: 11, why: '醫療保險能分擔受保費用，應按已有保障和家中其他需要規劃。' },
+        saveMarried: { icon: '🐖', name: '為退休而儲蓄', invest: 4, why: '及早儲蓄有助累積退休資金，同時要為較早到期的開支留足預算。' },
+        marriedInvest: { icon: '📊', name: '投資部分餘款作長期儲蓄', invest: 3, why: '可運用真正的餘款作長期投資，另行準備有明確時限的開支。' },
+        reserveMarried: { icon: '🏦', name: '預留家庭應急現金', cash: 4, protect: 3, why: '應急現金可應付突發開支或收入短暫下降。' },
+        partyLoan: { icon: '🥂', name: '以貸款支付婚後聚會費用', fit: 'trap', life: -5, why: '非必要借貸會加重還款負擔，擠壓已計劃的開支。' },
+        marriedLuxury: { icon: '🛍️', name: '大幅增加非必要消費', fit: 'trap', life: -4, why: '增加非必要消費會減少可用於保障及長期儲蓄的資金。' },
+      },
+      scenarios: [
+        {
+          id: 'single-income-home',
+          scene: game => (game.reports[0].scenario.id === 'young-flat' ? '你後來售出原有單位。新婚後，你和伴侶暫時租住。' : '你和伴侶新婚後租住單位。') + '你們計劃兩年內買樓。伴侶暫停工作，家庭開支全靠你的工資。',
+          priorities: {
+            deposit: '配合兩年內置業的時間表，逐步儲足首期。',
+            spouseCover: '若你身故，人壽保障可減輕伴侶失去家庭主要收入的財務負擔。',
+          },
+          otherCards: ['marriedMedical', 'saveMarried', 'marriedInvest', 'reserveMarried', 'partyLoan'],
+          events: ['deposit', 'income'],
+        },
+        {
+          id: 'renovation-study',
+          scene: game => (game.reports[0].scenario.id === 'young-flat' ? '你和伴侶新婚後住進你早年購入、最近裝修過的單位。' : '你和伴侶新婚後剛搬入新居。') + '你們尚有一筆裝修貸款分期償還。你打算明年修讀兼讀專業課程，以便轉職。',
+          priorities: {
+            marriedLoan: '把每期裝修貸款還款列入家庭預算。',
+            studyMarried: '以便支付明年的兼讀專業課程學費。',
+          },
+          otherCards: ['marriedMedical', 'saveMarried', 'marriedInvest', 'reserveMarried', 'partyLoan'],
+          events: ['renovationLoan', 'marriedTuition'],
+        },
+        {
+          id: 'dual-income',
+          scene: '你和伴侶新婚後繼續工作，兩人的僱員醫療福利只涵蓋門診。你們希望退休後維持現時的生活方式，現在開始規劃退休儲蓄。',
+          priorities: {
+            marriedMedical: '分擔你和伴侶日後受保的住院開支。',
+            saveMarried: '及早累積資金，以維持退休後理想的生活水平。',
+          },
+          otherCards: ['spouseCover', 'marriedInvest', 'reserveMarried', 'partyLoan', 'marriedLuxury'],
+          events: ['marriedHospital'],
+        },
+      ],
+    },
+    {
+      age: 34, name: '已婚並育有年幼子女', short: '育有年幼子女',
+      cards: {
+        babyRoom: { icon: '🛠️', name: '預留嬰兒房裝修費用', life: 6 },
+        education: { icon: '📚', name: '為子女設立教育基金', life: 4, why: '可以提早準備日後升學費用，也要預留近期家庭開支。' },
+        familyDeposit: { icon: '🏠', name: '為較大住宅單位的首期儲蓄', life: 7 },
+        childCover: { icon: '🩺', name: '為子女購買醫療保險', protect: 15, why: '醫療保險可分擔子女的受保開支，家庭也有其他已知的目標。' },
+        carLoan: { icon: '🚙', name: '償還汽車貸款', life: 6 },
+        familyCash: { icon: '🏦', name: '預留家庭應急現金', cash: 4, protect: 3, why: '應急現金可應付未預計的家庭開支。' },
+        saveParents: { icon: '🐖', name: '有餘款便繼續為退休儲蓄', invest: 4, why: '退休仍是長期目標，也要應付情境內的家庭需要。' },
+        gambleEducation: { icon: '📉', name: '把教育預算全押在普通股', fit: 'trap', protect: -5, why: '升學費用有繳付期限，將教育預算集中在普通股會增加資金不足的風險。' },
+        familyLuxury: { icon: '🛍️', name: '以貸款支付豪華家庭旅行', fit: 'trap', life: -5, why: '額外的非必要借貸會擠壓原有的家庭預算。' },
+      },
+      scenarios: [
+        {
+          id: 'baby-room',
+          scene: '你和伴侶的孩子剛出生。你們打算暑假把書房改成嬰兒房，亦希望將來能負擔孩子的專上教育。',
+          priorities: {
+            babyRoom: '以便支付暑假的嬰兒房改裝工程。',
+            education: '由孩子年幼起逐步累積日後的升學費用。',
+          },
+          otherCards: ['childCover', 'familyCash', 'saveParents', 'gambleEducation', 'familyLuxury'],
+          events: ['babyRoom'],
+        },
+        {
+          id: 'larger-home',
+          scene: '你和伴侶有兩名年幼子女，打算三年內購入較大的住宅單位。你們的公司醫療計劃只保障僱員本人。',
+          priorities: {
+            familyDeposit: '配合三年內購置較大住宅單位的計劃。',
+            childCover: '分擔子女日後受保的醫療開支。',
+          },
+          otherCards: ['education', 'familyCash', 'saveParents', 'gambleEducation', 'familyLuxury'],
+          events: ['familyDeposit', 'childHospital'],
+        },
+        {
+          id: 'car-and-education',
+          scene: '你和伴侶以貸款購入一輛汽車接送兩名幼童，仍有兩年供款。你們也希望開始為子女日後升學作準備。',
+          priorities: {
+            carLoan: '為未來兩年的汽車貸款供款預留款項。',
+            education: '提早累積子女日後的升學費用。',
+          },
+          otherCards: ['childCover', 'familyCash', 'saveParents', 'gambleEducation', 'familyLuxury'],
+          events: ['carLoan'],
+        },
+      ],
+    },
+
+    {
+      age: 47, name: '已婚並育有較年長子女', short: '育有較年長子女',
+      cards: {
+        mortgage: { icon: '🏠', name: '償還住宅按揭貸款', life: 7 },
+        university: { icon: '🎓', name: '儲備子女的大學學費', life: 5 },
+        lifeMidlife: { icon: '🛡️', name: '為主要收入者購買人壽保險', protect: 12, why: '人壽保障有助仍依靠家庭收入的子女，應與情境交代的需要一同考慮。' },
+        midlifeCover: { icon: '🩺', name: '增加住院醫療保險', protect: 10, why: '住院醫療保險可分擔受保費用，應先檢視現有保障。' },
+        saveMidlife: { icon: '🐖', name: '增加退休儲蓄', invest: 6, why: '退休是長期目標，也要為較早到期的開支預留資金。' },
+        travelFamily: { icon: '🧳', name: '安排預算內的家庭旅遊', life: 2, why: '旅遊可以納入預算，先確認已為情境中的主要財務需要預留款項。' },
+        cashMidlife: { icon: '🏦', name: '預留家庭應急現金', cash: 4, protect: 3, why: '應急現金可填補臨時缺口，已知開支可另外儲備。' },
+        borrowTravel: { icon: '💳', name: '借大額貸款作豪華旅遊', fit: 'trap', life: -5, why: '非必要借貸會增加家庭還款負擔。' },
+        dropSavings: { icon: '🛍️', name: '停止為退休儲蓄，把餘款全數用於消費', fit: 'trap', life: -5, why: '停止儲蓄會減少可用於退休後生活的資金。' },
+      },
+      scenarios: [
+        {
+          id: 'mortgage-university',
+          scene: '你最近加薪，現居單位的住宅按揭尚有六年才供完。孩子已獲大學有條件取錄，預計明年入學。',
+          priorities: {
+            mortgage: '運用部分較高收入減輕尚未償還的按揭負擔。',
+            university: '以便在孩子明年入學時繳付。',
+          },
+          otherCards: ['midlifeCover', 'saveMidlife', 'travelFamily', 'cashMidlife', 'borrowTravel'],
+          events: ['mortgage', 'university'],
+        },
+        {
+          id: 'overseas-university',
+          scene: '你現時是家中唯一有工資收入的人。孩子仍由你供養，計劃兩年後到海外升讀大學。',
+          priorities: {
+            lifeMidlife: '若你身故，人壽保障可減輕家人失去主要收入的財務負擔。',
+            university: '按孩子預計到海外升學的日期，準備海外大學學費。',
+          },
+          otherCards: ['midlifeCover', 'saveMidlife', 'travelFamily', 'cashMidlife', 'borrowTravel'],
+          events: ['university'],
+        },
+        {
+          id: 'change-job',
+          scene: '這些年間，你和伴侶已為子女備妥大學學費。你轉職後，僱主提供的住院保障縮減，家庭收入則有所增加。你們希望退休後維持現有生活水平。',
+          priorities: {
+            midlifeCover: '補足轉職後的住院保障。',
+            saveMidlife: '運用部分較高收入累積退休後所需的資金。',
+          },
+          otherCards: ['lifeMidlife', 'travelFamily', 'cashMidlife', 'borrowTravel', 'dropSavings'],
+          events: ['midlifeHospital'],
+        },
+      ],
+    },
+    {
+      age: 59, name: '退休前', short: '退休前',
+      cards: {
+        savePre: { icon: '🐖', name: '增加退休儲蓄', invest: 13, why: '如果退休儲備仍有缺口，可趁在職時累積更多資金。' },
+        cashPre: { icon: '🏦', name: '預留退休後的醫療費', cash: 6, protect: 7, why: '及早準備可即時動用的款項，有助支付退休後的醫療費用。' },
+        mortgagePre: { icon: '🏠', name: '償還住宅按揭貸款', life: 7 },
+        reduceRisk: { icon: '⚖️', name: '調整快將動用的退休資金配置', rebalance: true, protect: 4, why: '把快將動用的退休資金安排在波動較低的存款，減少跌市的影響。' },
+        travelPre: { icon: '🧳', name: '在有餘款時預留旅遊費', life: 3, why: '可以為旅遊編列預算，並為退休時已知的需要留足款項。' },
+        heavyLife: { icon: '🛡️', name: '大幅加購人壽保險', fit: 'trap', life: -4, protect: -2, why: '子女已經濟獨立，大幅加購人壽保險會擠壓退休預算。' },
+        stockPre: { icon: '📉', name: '把大部分退休金轉投普通股', fit: 'trap', stockShift: true, protect: -5, why: '快將退休時遇上跌市，等候股價回升的時間較少。' },
+        giftPre: { icon: '🎁', name: '把大部分退休儲蓄送給已獨立的子女', fit: 'trap', cash: -4, why: '子女已能自立，送出大部分儲蓄會削弱自己的退休負擔能力。' },
+      },
+      scenarios: [
+        {
+          id: 'retirement-gap',
+          retirementAge: 61,
+          scene: '你的子女已經濟獨立，你計劃兩年後退休。你估計現有儲備不足以維持預期的退休生活，屆時亦須定期覆診及配藥。',
+          priorities: {
+            savePre: '縮小現有退休儲備與預期退休生活開支之間的差額。',
+            cashPre: '以便在退休後支付定期覆診及藥物開支。',
+          },
+          otherCards: ['reduceRisk', 'travelPre', 'heavyLife', 'stockPre', 'giftPre'],
+          events: ['preMedical', 'market'],
+        },
+        {
+          id: 'retirement-mortgage',
+          retirementAge: 63,
+          scene: '你的子女已經濟獨立。你近年換樓，計劃四年後退休，屆時新居仍有三年按揭供款。你希望維持現有生活方式，估計單靠每月退休金會有不足。',
+          priorities: {
+            mortgagePre: '趁仍有工資收入時減少欠款，減輕退休後的供款負擔。',
+            savePre: '為每月退休金與預期生活開支之間的差額額外儲蓄。',
+          },
+          otherCards: ['cashPre', 'reduceRisk', 'travelPre', 'heavyLife', 'stockPre'],
+          events: ['preMortgage'],
+        },
+        {
+          id: 'retirement-risk',
+          retirementAge: 60,
+          scene: game => '你的子女已經濟獨立，你明年退休，首年的生活費要從退休儲備支付。' + (game.assets.high > 0 ? '儲備中有普通股，股價波動可能影響這筆資金。' : '你正考慮應把首年要用的資金留作存款，還是投放在普通股。') + '你亦預計退休後不久要支付一筆牙科費用。',
+          priorities: {
+            reduceRisk: '把首年預計要用的款項安排在波動較低的存款，減少跌市的影響。',
+            cashPre: '另行預留可即時動用的款項，支付退休初期的牙科費用。',
+          },
+          otherCards: ['savePre', 'travelPre', 'heavyLife', 'stockPre', 'giftPre'],
+          events: ['market', 'dental'],
+        },
+      ],
+    },
+    {
+      age: 65, name: '退休', short: '退休',
+      cards: {
+        daily: { icon: '🧺', name: '安排定期提取退休金支付日常開支', life: 10, why: '編列日常開支預算有助維持退休生活。' },
+        medical: { icon: '🩺', name: '預留可即時動用的醫療費', cash: 6, protect: 10, why: '可即時動用的款項能減少因醫療開支而被迫出售投資的機會。' },
+        estate: { icon: '📜', name: '安排遺產分配', life: 3, protect: 6, why: '及早訂明分配意願有助家人日後處理遺產。' },
+        funeral: { icon: '📜', name: '預先安排身後開支', life: 3, protect: 6 },
+        retiredTrip: { icon: '🧳', name: '以部分餘款安排退休旅行', life: 3, why: '旅遊可以納入退休預算，並為日常、醫療等需要留足款項。' },
+        illiquid: { icon: '🔒', name: '把手頭現金全數鎖進長期投資', fit: 'trap', lockCash: true, protect: -6, why: '長期投資中的款項未必能即時支付突發開支。' },
+        stockRetired: { icon: '📉', name: '把大部分退休金轉投普通股', fit: 'trap', stockShift: true, protect: -5, why: '遇上跌市時可能要變賣普通股，令維持退休生活的資金減少。' },
+        overspend: { icon: '🛍️', name: '在退休首年花掉大部分現金', fit: 'trap', cash: -6, life: -3, why: '過早花掉儲備會令日後開支更難應付。' },
+      },
+      scenarios: [
+        {
+          id: 'retirement-emergency',
+          scene: '你退休時收到一筆退休金，日後的膳食、交通和水電費均要從中支付。你也擔心突然住院時要即時付款。',
+          priorities: {
+            daily: '以便支付膳食、交通和水電費，維持退休生活。',
+            medical: '預留應急醫療費，以便支付突發住院開支。',
+          },
+          otherCards: ['estate', 'retiredTrip', 'illiquid', 'stockRetired', 'overspend'],
+          emergencyChance: .72,
+        },
+        {
+          id: 'grandchildren',
+          scene: '退休後，你每月要從退休儲備支付日常開支。你希望日後把部分存款留給兩名孫輩，並已想好分配比例。',
+          priorities: {
+            daily: '按每月的退休預算提款，以便支付生活費。',
+            estate: '例如訂立遺囑，列明兩名孫輩各自可獲的份額。',
+          },
+          otherCards: ['medical', 'retiredTrip', 'illiquid', 'stockRetired', 'overspend'],
+          emergencyChance: .72,
+          estatePlan: {
+            card: 'estate',
+            ready: '你已訂明兩名孫輩的遺產分配比例，家人日後可按你的意願處理。',
+            missing: '你想留給兩名孫輩的存款仍有待訂明分配安排。',
+          },
+        },
+        {
+          id: 'regular-care',
+          scene: '你的每月退休金足以支付基本日常開支，近來覆診及藥物費用有所增加。你也希望家人日後安排身後事時毋須臨時籌錢。',
+          priorities: {
+            medical: '以便支付持續的覆診及藥物開支。',
+            funeral: '例如預留殮葬費，減輕家人屆時的財務負擔。',
+          },
+          otherCards: ['daily', 'retiredTrip', 'illiquid', 'stockRetired', 'overspend'],
+          dailyIncome: 10,
+          emergencyChance: 0,
+          estatePlan: {
+            card: 'funeral',
+            ready: '你已為身後開支作預算，家人日後可按安排使用預留款項。',
+            missing: '你希望家人毋須臨時籌錢，殮葬開支仍有待安排。',
+          },
+        },
+      ],
+    },
+  ];
+
+  const EARLY_EVENTS = {
+    tuition: {
+      card: 'study', name: '文憑課程提早繳交學費', buffered: 1, cost: 3,
+      ready: '你已預留文憑課程的學費，可以按時繳交。', lucky: '學校容許分期繳交學費，你有較多時間準備。',
+    },
+    wedding: {
+      card: 'wedding', name: '婚禮訂金比預期早到期', buffered: 1, cost: 3,
+      ready: '為婚禮預留的資金足以支付訂金。', lucky: '你們找到可延後付訂金的場地。',
+    },
+    youngHospital: {
+      card: 'ownMedical', name: '你需要短期住院', buffered: 1, cost: 4,
+      ready: '你已為自己購買醫療保險，保險分擔了受保的住院費用。', lucky: '你需要自付的住院費較少，仍能照常分擔母親的生活費。',
+    },
+    youngMortgage: {
+      card: 'youngMortgage', name: '首期按揭供款將到期', buffered: 1, cost: 3,
+      ready: '你已為每月供款預留預算，首期供款可以如期繳交。', lucky: '首期按揭供款的金額較低，仍可應付。',
+    },
+    exam: {
+      card: 'study', name: '專業考試開始報名', buffered: 1, cost: 3,
+      ready: '你有足夠的進修儲蓄支付課程及考試費用。', lucky: '舊生報讀課程及考試可享費用優惠，預算壓力較小。',
+    },
+    deposit: {
+      card: 'deposit', name: '買樓時要補首期', buffered: 1, cost: 4,
+      ready: '置業儲蓄已按時間表準備好，首期壓力受控。', lucky: '你找到樓價較低的單位，首期壓力較小。',
+    },
+    income: {
+      card: 'reserveMarried', cashThreshold: 4, name: '單薪家庭收入短暫下跌', buffered: 1, cost: 3,
+      ready: '家庭應急現金足以應付暫時的收入變化。', lucky: '工資很快回復，未造成短期資金缺口。',
+    },
+    renovationLoan: {
+      card: 'marriedLoan', name: '裝修貸款一期供款到期', buffered: 1, cost: 4,
+      ready: '你已把裝修貸款供款列入家庭預算，這期可以如期償還。', lucky: '這一期恰好有額外收入，可以應付裝修供款。',
+    },
+    marriedTuition: {
+      card: 'studyMarried', name: '兼讀專業課程開始收費', buffered: 1, cost: 3,
+      ready: '你已為進修預留款項，可以繳交課程學費。', lucky: '課程可以分期收費，減輕了這期的開支壓力。',
+    },
+    marriedHospital: {
+      card: 'marriedMedical', name: '伴侶需要短期住院', buffered: 1, cost: 4,
+      ready: '你們已安排住院醫療保障，保險分擔了受保費用。', lucky: '伴侶需要自付的住院費較少，現有預算足以應付。',
+    },
+    babyRoom: {
+      card: 'babyRoom', name: '嬰兒房裝修工程即將開始', buffered: 1, cost: 4,
+      ready: '你們已預留嬰兒房裝修費用，可以按計劃開工。', lucky: '承辦商提出較便宜的方案，工程開支有所減少。',
+    },
+    familyDeposit: {
+      card: 'familyDeposit', name: '較大住宅單位的首期將到期', buffered: 1, cost: 4,
+      ready: '你們已為較大單位儲起首期，可以按時支付。', lucky: '你們找到價格較低的單位，能應付首期。',
+    },
+    childHospital: {
+      card: 'childCover', name: '孩子需要短期住院', buffered: 1, cost: 4,
+      ready: '你已為孩子購買醫療保險，保險分擔了受保的住院費用。', lucky: '這次治療的自付費用較少。',
+    },
+    carLoan: {
+      card: 'carLoan', name: '汽車貸款供款到期', buffered: 1, cost: 4,
+      ready: '你們已為兩年內的供款預留預算，可以如期還款。', lucky: '這一期有額外收入，可以支付汽車貸款供款。',
+    },
+    mortgage: {
+      card: 'mortgage', name: '按揭每月供款上升', buffered: 1, cost: 4,
+      ready: '你已減少未償還按揭，供款升幅的影響較小。', lucky: '按揭供款只短暫上升，家庭仍可應付。',
+    },
+    midlifeHospital: {
+      card: 'midlifeCover', name: '轉職後需要住院', buffered: 1, cost: 5,
+      ready: '你已補足住院醫療保障，保險分擔了受保費用。', lucky: '這次住院的自付額較少，家庭仍可應付。',
+    },
+    preMedical: {
+      card: 'cashPre', name: '退休後的覆診預算增加', buffered: 1, cost: 4,
+      ready: '你已為覆診及藥物預留可動用的款項，足以應付增加的費用。', lucky: '初步估算的額外費用較少，現有預算仍可應付。',
+    },
+    preMortgage: {
+      card: 'mortgagePre', name: '退休前重新估算按揭供款', buffered: 1, cost: 4,
+      ready: '你在仍有工資收入時減少了欠款，退休後的供款負擔較輕。', lucky: '按揭供款暫時維持，你仍有時間為退休後的還款作準備。',
+    },
+    dental: {
+      card: 'cashPre', name: '牙科費用較預期高', buffered: 1, cost: 4,
+      ready: '你已另外預留牙科費用，可以按原定時間接受治療。', lucky: '診所可以分期收費，短期資金壓力較小。',
+    },
+  };
+
+  function universityEvent(game) {
+    const earlyFund = game.flags.has('education');
+    const tuitionFund = game.flags.has('university');
+    const funded = earlyFund && tuitionFund;
+    return earlyShock(game, {
+      name: '子女收到大學取錄通知',
+      prepared: funded,
+      buffered: 1,
+      cost: earlyFund || tuitionFund ? 3 : 6,
+      ready: '你由孩子年幼時開始儲蓄，最近也補足了大學學費。',
+      lucky: '孩子獲得獎助學金，這次升學開支較低。',
+      cause: funded ? '教育基金已備好，另有少量額外開支。' : earlyFund || tuitionFund
+        ? '你已有部分升學儲蓄，仍要補足學費。'
+        : '你未預留教育基金或大學學費，入學時出現資金缺口。',
+    });
+  }
+
+  function marketEvent(game) {
+    const severe = game.random() < .5;
+    const lost = Math.round(game.assets.high * (severe ? .42 : .28) * 10) / 10;
+    game.assets.high -= lost;
+    adjust(game, -Math.ceil(lost / 2), -Math.ceil(lost));
+    return {
+      name: severe ? '股市大幅下跌' : '股市回落',
+      shock: lost > 0,
+      outcome: lost ? `普通股持倉令退休儲備減少 ${units(lost)} 枚代幣。距離退休愈近，等待回升的時間愈少。`
+        : '你的退休組合沒有普通股，這次跌市沒有直接拖低你的退休儲備。',
+    };
+  }
+
+  function retirementEvent(game) {
+    const { scenario } = game;
+    const dailyCost = game.flags.has('daily') ? 6 : 10;
+    const dailyNeed = Math.max(0, dailyCost - (scenario.dailyIncome ?? 0));
+    const paid = withdraw(game, dailyNeed, ['low', 'mid', 'high']);
+    const dailyGap = dailyNeed - paid - spendCash(game, dailyNeed - paid);
+    if (dailyGap > 0) adjust(game, -Math.ceil(dailyGap * 2), 0);
+
+    const emergency = game.random() < scenario.emergencyChance;
+    const higher = game.random() < .5;
+    const bill = emergency ? (higher ? 10 : 7) : (higher ? 3 : 2);
+    const cash = spendCash(game, bill);
+    const deposit = withdraw(game, bill - cash, ['low']);
+    const sale = withdraw(game, bill - cash - deposit, ['mid', 'high']);
+    const gap = bill - cash - deposit - sale;
+    game.sold = sale;
+    if (sale > .001 || gap > .001) adjust(game, -(sale > .001 ? 9 : 0) - Math.ceil(gap * 3 - .001), -Math.ceil(gap * 2 - .001));
+
+    const dailyText = scenario.dailyIncome
+      ? '65 至 80 歲的基本日常開支由每月退休金支付。'
+      : `65 至 80 歲的日常開支用去 ${units(dailyCost - dailyGap)} 枚代幣。${dailyGap > 0 ? `尚欠 ${units(dailyGap)} 枚，必須縮減日常消費。` : ''}`;
+    const outcome = `醫療費 ${bill} 枚。現金及銀行存款支付 ${units(cash + deposit)} 枚。${sale > .001 ? `流動資金不足，須變賣投資 ${units(sale)} 枚。` : ''}${gap > .001 ? `仍欠 ${units(gap)} 枚，生活水平受壓。` : sale <= .001 ? '你能如期繳付。' : ''}`;
+    const plan = scenario.estatePlan;
+    return {
+      name: emergency ? '突發醫療開支' : '退休後的定期醫療開支',
+      shock: sale > .001 || gap > .001,
+      outcome,
+      extra: dailyText,
+      estate: plan ? (game.flags.has(plan.card) ? plan.ready : plan.missing) : '',
+    };
+  }
+
+  function resolveEvent(game) {
+    if (game.stage === STAGES.length - 1) return retirementEvent(game);
+    const events = game.scenario.events;
+    const id = events.length === 1 ? events[0] : events[Math.floor(game.random() * events.length)];
+    if (id === 'university') return universityEvent(game);
+    if (id === 'market') return marketEvent(game);
+    const options = EARLY_EVENTS[id];
+    const prepared = game.flags.has(options.card) || (options.cashThreshold !== undefined && game.cash >= options.cashThreshold);
+    const cause = prepared ? '你已有準備，仍需應付少量額外開支。' : '這筆開支仍須另覓資金。';
+    return earlyShock(game, { ...options, prepared, cause });
+  }
+
+  const RISKS = [
+    { id: 'low', name: '低風險 · 銀行存款', detail: '價值較穩定，增長較少。' },
+    { id: 'mid', name: '中風險 · 債券', detail: '有一定增長機會，也可能受利率或市場變動影響。' },
+    { id: 'high', name: '高風險 · 普通股', detail: '增長潛力較高，跌市時可能大幅貶值。' },
+  ];
+
+  const QUIZ = [
+    { question: '陳生剛有一個新生嬰兒，並打算裝修房間給嬰兒。以下哪項最切合題意？', answers: ['把資金用於遺產策劃', '預留嬰兒房的裝修費', '增加一般消閒開支'], correct: 1, why: '裝修是題目已交代的需要，答案要寫明款項用途。' },
+    { question: '子女已經濟獨立，何女士還有數年退休。她應把哪項列為首要目標？', answers: ['增加退休儲備', '大幅加購人壽保險', '把大部分退休金投入普通股'], correct: 0, why: '退休在即，應先備足維持退休生活的資金，並留意投資波動。' },
+    { question: '退休人士預留可即時動用的醫療費，主要有甚麼作用？', answers: ['提高普通股的回報', '減少支付日常開支', '減少因突發開支而被迫出售資產的機會'], correct: 2, why: '能即時動用的資金可以先支付醫療費，減少在不利時機出售投資的需要。' },
+  ];
+
+  const MAX_SLOTS = 2;
+  const INITIAL_CHOICES = 12;
+  const clamp = value => Math.max(0, Math.min(100, Math.round(value)));
+  const units = value => String(Math.round(value * 10) / 10);
+  const ready = assets => clamp((assets.low + assets.mid + assets.high) * 5);
+
+  function shuffled(items, random) {
+    const result = [...items];
+    for (let index = result.length - 1; index > 0; index--) {
+      const swap = Math.floor(random() * (index + 1));
+      [result[index], result[swap]] = [result[swap], result[index]];
+    }
+    return result;
+  }
+
+  function newGame(playerName, random = Math.random) {
+    const game = {
+      playerName, random, stage: 0, choices: INITIAL_CHOICES, nextStageChoices: 0,
+      planningCards: 1, powerUsed: false, life: 55, protect: 41,
+      cash: 2, assets: { low: 0, mid: 0, high: 0 }, flags: new Set(), reports: [], sold: 0,
+    };
+    openStage(game);
+    return game;
+  }
+
+  function openStage(game) {
+    const config = STAGES[game.stage];
+    const scenario = config.scenarios[Math.floor(game.random() * config.scenarios.length)];
+    const priorityCards = Object.entries(scenario.priorities).map(([id, why]) => ({
+      ...config.cards[id], id, fit: 'good', why,
+    }));
+    const otherCards = shuffled(scenario.otherCards.map(id => ({ id, fit: 'fair', ...config.cards[id] })), game.random);
+    const scene = typeof scenario.scene === 'function' ? scenario.scene(game) : scenario.scene;
+    game.scenario = scenario;
+    game.scene = scene;
+    if (game.stage === STAGES.length - 1) {
+      const previous = game.reports.at(-1).scenario;
+      const mortgage = previous.id === 'retirement-mortgage' ? '你仍須為退休初期餘下的按揭安排供款。' : '';
+      game.scene = `你在 ${previous.retirementAge} 歲退休。${scene}${mortgage}`;
+    }
+    game.priorityCards = priorityCards;
+    // Keep both scenario answers playable and vary the four other cards.
+    game.queue = shuffled([...priorityCards, ...otherCards.slice(0, -1)], game.random);
+    game.undrawn = otherCards.at(-1);
+    game.stageCards = [...game.queue, game.undrawn];
+    game.decisions = [];
+    game.status = 'choice';
+    game.stopReason = '';
+    game.feedback = '';
+    game.feedbackTone = '';
+  }
+
+  const slots = game => MAX_SLOTS - game.decisions.filter(item => item.take).length;
+  const futureReserve = game => STAGES.length - game.stage - 1;
+  const canSpend = game => game.choices > futureReserve(game);
+  const availablePower = game => game.status === 'choice' && !game.powerUsed && game.queue.length >= 5 && canSpend(game);
+  const availablePlanning = game => game.status === 'choice' && game.planningCards > 0 && canSpend(game);
+  const suitableChoiceFeedback = stage => stage < STAGES.length - 1
+    ? '選得好，選擇卡 +1（下一階段可用）' : '選得好，切合情境';
+
+  function adjust(game, life = 0, protection = 0) {
+    game.life = clamp(game.life + life);
+    game.protect = clamp(game.protect + protection);
+  }
+
+  function acceptEffect(game, card, risk) {
+    game.flags.add(card.id);
+    adjust(game, card.life, card.protect);
+    game.cash = Math.max(0, game.cash + (card.cash || 0));
+    if (card.invest) game.assets[risk] += card.invest;
+    if (card.rebalance) {
+      game.assets.low += game.assets.high;
+      game.assets.high = 0;
+    }
+    if (card.stockShift) {
+      const lowMoved = Math.floor(game.assets.low * .75);
+      const midMoved = Math.floor(game.assets.mid * .75);
+      game.assets.low -= lowMoved;
+      game.assets.mid -= midMoved;
+      game.assets.high += lowMoved + midMoved;
+    }
+    if (card.lockCash) {
+      // Locked assets remain sellable in an emergency, yet are outside available cash.
+      game.assets.mid += game.cash;
+      game.cash = 0;
+    }
+  }
+
+  function decide(game, card, take, { risk, method = 'single' } = {}) {
+    if (game.status !== 'choice' || !canSpend(game) || slots(game) === 0) return false;
+    const index = game.queue.indexOf(card);
+    const previous = game.decisions.find(item => item.card === card);
+    if (method === 'planning') {
+      if (!take || !availablePlanning(game) || !game.stageCards.includes(card) || previous?.take) return false;
+    } else if (method === 'power') {
+      if (!take || !availablePower(game) || index < 0 || index > 4) return false;
+    } else if (index !== 0) return false;
+    if (take && card.invest && !RISKS.some(option => option.id === risk)) return false;
+
+    if (index >= 0) game.queue.splice(index, 1);
+    if (card === game.undrawn) game.undrawn = null;
+    if (previous) game.decisions.splice(game.decisions.indexOf(previous), 1);
+    game.choices--;
+    game.decisions.push({ card, take, risk, method });
+    if (method === 'power') game.powerUsed = true;
+    if (method === 'planning') game.planningCards--;
+    if (take) {
+      acceptEffect(game, card, risk);
+      if (card.fit === 'good' && futureReserve(game) > 0) game.nextStageChoices++;
+      if (card.earnPlanning) game.planningCards++;
+    }
+    game.feedbackTone = take && card.fit === 'trap' ? 'warn' : '';
+    const action = take ? '已接受' : '已略過';
+    game.feedback = `選擇卡 -1。${action}「${card.name}」。`;
+    if (take && card.earnPlanning) game.feedback += '獲得 1 張理財規劃卡。';
+    if (take && card.fit !== 'good') game.feedback += card.why;
+    if (take && card.invest && risk === 'high' && game.stage >= 4) {
+      game.feedback += '接近退休時，普通股波動仍可能削弱儲備。';
+    }
+
+    if (slots(game) === 0) game.stopReason = '已選滿兩張。';
+    else if (!game.queue.length) game.stopReason = '已看完本階段逐一顯示的選項。';
+    else if (!canSpend(game)) game.stopReason = game.choices ? '餘下次數已留給往後階段。' : '已用完人生選擇次數。';
+    if (game.stopReason) game.status = 'review';
+    return true;
+  }
+
+  function spendCash(game, amount) {
+    const paid = Math.min(game.cash, amount);
+    game.cash -= paid;
+    return paid;
+  }
+
+  function withdraw(game, amount, order) {
+    let left = amount;
+    for (const type of order) {
+      const paid = Math.min(game.assets[type], left);
+      game.assets[type] -= paid;
+      left -= paid;
+    }
+    return amount - left;
+  }
+
+  function earlyShock(game, options) {
+    const hit = game.random() < (options.prepared ? .16 : .85);
+    let outcome = options.prepared ? options.ready : options.lucky;
+    if (hit) {
+      const need = options.prepared ? options.buffered : options.cost;
+      const paid = spendCash(game, need);
+      const gap = need - paid;
+      if (gap) {
+        adjust(game, -gap * 2, -gap);
+        outcome = `${options.cause} 用去 ${units(paid)} 枚應急代幣，尚欠 ${units(gap)} 枚，生活水平下降。`;
+      } else {
+        outcome = `${options.cause} 你用 ${units(paid)} 枚應急代幣應付，生活水平維持。`;
+      }
+    }
+    return { name: options.name, outcome, shock: hit };
+  }
+
+  function finishStage(game) {
+    if (game.status !== 'review') return null;
+    if (game.stage < 4) {
+      const stocksRise = game.random() < .65;
+      game.assets.mid = Math.round(game.assets.mid * 1.05 * 10) / 10;
+      game.assets.high = Math.round(game.assets.high * (stocksRise ? 1.14 : .90) * 10) / 10;
+    }
+    const before = { life: game.life, protect: game.protect, ready: ready(game.assets) };
+    const event = resolveEvent(game);
+    const after = { life: game.life, protect: game.protect, ready: ready(game.assets) };
+    const report = {
+      stage: game.stage, scenario: game.scenario, scene: game.scene, priorityCards: game.priorityCards,
+      decisions: [...game.decisions], locked: [...game.queue], undrawn: game.undrawn,
+      event, before, after, stopReason: game.stopReason,
+    };
+    game.reports.push(report);
+    game.status = 'event';
+    return report;
+  }
+
+  function advance(game) {
+    if (game.status !== 'event') return;
+    if (game.stage === STAGES.length - 1) game.status = 'report';
+    else {
+      game.choices += game.nextStageChoices;
+      game.nextStageChoices = 0;
+      game.stage++;
+      openStage(game);
+    }
+  }
+
+  function scoreFor(game) {
+    const score = clamp(game.life * .45 + game.protect * .25 + ready(game.assets) * .30);
+    if (game.sold > .001) return { score, rank: '被迫變賣資產', detail: '可即時動用的資金不足，醫療開支令你必須出售部分投資。' };
+    if (score >= 72 && game.life >= 68 && ready(game.assets) >= 35) return { score, rank: '安穩享福', detail: '經過多年提取退休金和應付醫療費後，你仍維持到理想的生活水平。' };
+    if (game.life < 45) return { score, rank: '退休生活受壓', detail: '退休開支超出資金可負擔的範圍，你需要縮減生活開支。' };
+    return { score, rank: '勉強維持', detail: '你仍能維持部分預期生活，多留一點退休儲備會有較大緩衝。' };
+  }
+
+  const gameArea = document.getElementById('game');
+  const timeline = document.getElementById('timeline');
+  const dialog = document.getElementById('choice-dialog');
+  const live = document.getElementById('announcement');
+  let game = null;
+  let pending = null;
+
+  function startPanel() {
+    return `<section class="panel start-panel" aria-labelledby="start-title">
+      <h2 id="start-title" class="text-xl font-bold">展開你的理財人生</h2>
+      <p class="hint muted">由 22 歲開始，每個人生階段會抽出一個情境。按你的處境選擇最多兩張卡。</p>
+      <form id="player-form">
+        <label class="name-label" for="player-name">你的姓名</label>
+        <input class="name-field" id="player-name" name="playerName" maxlength="24" autocomplete="off" aria-describedby="name-error" required>
+        <p class="name-error small" id="name-error" role="alert"></p>
+        <div class="actions"><button class="btn primary" type="submit">開始遊戲</button></div>
+      </form>
+    </section>`;
+  }
+
+  function stageArt(age, label, title, copy) {
+    const playerName = game.playerName.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+    return `<section class="stage" aria-labelledby="stage-title">
+      <div class="stage-copy">
+        <span class="tag">${label}</span><h2 id="stage-title" tabindex="-1">${title}</h2>
+        <p class="player-name">主角 <bdi>${playerName}</bdi></p>
+        <p>${copy}</p>
+      </div>
+      <div class="age-art" aria-hidden="true"><div class="age-num">${age}</div><div class="age-unit">歲</div></div>
+    </section>`;
+  }
+
+  function meter(label, value, color) {
+    return `<div class="stat-row"><span>${label}</span><strong>${value}</strong>
+      <div class="meter" role="meter" aria-label="${label}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${value}" style="--meter:${color}"><span style="width:${value}%"></span></div></div>`;
+  }
+
+  function meters() {
+    return meter('生活水平', game.life, '#468158') + meter('財務保障', game.protect, '#467c77') + meter('退休儲備', ready(game.assets), '#886f3b');
+  }
+
+  function sidePanel() {
+    const stopHint = canSpend(game) ? '接受或略過各用 1 次。' : (game.choices ? '餘下次數已留給往後階段。' : '已用完人生選擇次數。');
+    const rewardHint = game.status !== 'choice' && game.nextStageChoices ? ` 下一階段可多用 ${game.nextStageChoices} 次。`
+      : futureReserve(game) > 0 ? ' 合適選項的獎勵在下一階段入帳。' : '';
+    const stockTotal = game.assets.low + game.assets.mid + game.assets.high;
+    return `<aside class="side" aria-label="遊戲狀態">
+      <section class="panel"><div class="counters">
+        <div class="count"><small>人生選擇剩餘</small><b><span id="choice-count">${game.choices}</span> 次</b></div>
+        <div class="count"><small>本階段尚可接受</small><b><span id="slot-count">${slots(game)}</span> 張</b></div>
+      </div><p class="hint small muted">${stopHint}${rewardHint}</p></section>
+      <section class="panel"><h3>理財指標</h3>${meters()}
+        <p class="stock-note small muted">應急現金 ${units(game.cash)} 枚${stockTotal ? ` · 普通股 ${units(game.assets.high)} 枚` : ''}</p>
+      </section>
+    </aside>`;
+  }
+
+  function decisionPanel() {
+    const card = game.queue[0];
+    const visiblePower = availablePower(game);
+    const powerNote = game.powerUsed ? '今次人生已用。' : visiblePower ? '同時看五張，選一張接受。全程可用一次。' : '本階段暫未可用。';
+    return `<section class="panel" aria-labelledby="current-card">
+      <p class="card-position">已接受 ${MAX_SLOTS - slots(game)} / ${MAX_SLOTS}</p>
+      <div class="choice-card"><span class="choice-icon" aria-hidden="true">${card.icon}</span><div><h3 id="current-card" tabindex="-1">${card.name}</h3><p class="muted">${card.invest ? '接受後，選擇這筆資金的風險取向。' : '想想這筆預算是否切合你現階段的處境。'}</p></div></div>
+      <div class="actions"><button class="btn primary" id="take" type="button">接受</button><button class="btn" id="skip" type="button">略過</button></div>
+      <div class="power-wrap flex flex-wrap gap-2">
+        <div><button class="btn power" id="open-planning" type="button" aria-describedby="planning-hint" ${availablePlanning(game) ? '' : 'disabled'}>理財規劃 · ${game.planningCards} 張</button>
+          <p class="small muted" id="planning-hint">從本階段全部選項中選一張。</p></div>
+        <div><button class="btn" id="open-power" type="button" aria-describedby="power-hint" ${visiblePower ? '' : 'disabled'}><span aria-hidden="true">✦</span> 5個任你揀</button>
+          <p class="small muted" id="power-hint">${powerNote}</p></div>
+      </div>
+      <p class="feedback ${game.feedbackTone}">${game.feedback}</p>
+    </section>`;
+  }
+
+  function listCards(stage, decisions, locked = [], undrawn) {
+    const missed = card => card.fit === 'good' ? `<div class="small muted"><b>切合情境</b> · ${card.why}</div>` : '';
+    return `<ul class="review-items">
+      ${decisions.map(item => {
+        const label = item.take ? '已接受' : '已略過';
+        const risk = item.risk ? `（${RISKS.find(option => option.id === item.risk).name}）` : '';
+        const reward = item.take && item.card.fit === 'good' ? `<div class="small"><b>${suitableChoiceFeedback(stage)}</b></div>` : '';
+        const explanation = item.take ? `<div class="small muted">${item.card.why}</div>` : missed(item.card);
+        const method = item.method === 'planning' ? '（理財規劃）' : item.method === 'power' ? '（5個任你揀）' : '';
+        return `<li><b>${label}</b> · ${item.card.name}${risk}${method}${reward}${explanation}</li>`;
+      }).join('')}
+      ${locked.map(card => `<li><b>未能再選</b> · ${card.name}${missed(card)}</li>`).join('')}
+      ${undrawn ? `<li><b>本回合未抽中</b> · ${undrawn.name}</li>` : ''}
+    </ul>`;
+  }
+
+  function reviewPanel() {
+    return `<section class="panel"><h3 id="round-heading" tabindex="-1">本階段的取捨</h3><p class="small muted mt-1">${game.stopReason}</p>
+      <p class="feedback ${game.feedbackTone}">${game.feedback}</p>
+      ${listCards(game.stage, game.decisions)}
+      <div class="actions"><button class="btn primary" id="resolve" type="button">揭曉人生事件</button></div>
+    </section>`;
+  }
+
+  function changeText(report) {
+    const pieces = [['生活水平','life'], ['財務保障','protect'], ['退休儲備','ready']].flatMap(([name, key]) => {
+      const change = report.after[key] - report.before[key];
+      return change ? [`${name} ${change > 0 ? '+' : '−'}${Math.abs(change)}`] : [];
+    });
+    return pieces.join(' · ') || '三項指標維持';
+  }
+
+  function eventPanel(report) {
+    return `<section class="panel"><span class="tag">人生事件${game.stage === 5 ? ' · 65–80 歲' : ''}</span>
+      <div class="event ${report.event.shock ? 'shock' : ''}"><h3 id="round-heading" tabindex="-1">${report.event.name}</h3>
+      ${report.event.extra ? `<p>${report.event.extra}</p>` : ''}<p>${report.event.outcome}</p>
+      ${report.event.estate ? `<p>${report.event.estate}</p>` : ''}<p class="small font-bold">${changeText(report)}</p></div>
+      <div class="actions"><button class="btn primary" id="advance" type="button">${game.stage === 5 ? '查看 80 歲理財成績表' : '進入下一人生階段'}</button></div>
+    </section>`;
+  }
+
+  function reportDetails(report) {
+    const stage = STAGES[report.stage];
+    const taken = new Set(report.decisions.filter(item => item.take).map(item => item.card));
+    const missed = report.priorityCards.filter(card => !taken.has(card)).map(card => {
+      const label = report.locked.includes(card) ? '未能再選' : '已略過';
+      return `<li><b>${label}</b> · ${card.name}<div class="small muted">${card.why}</div></li>`;
+    }).join('');
+
+    return `<details ${report.stage === STAGES.length - 1 ? 'open' : ''}>
+      <summary>${stage.age} 歲 · ${stage.name}</summary>
+      <div class="details-body">
+        <p class="small muted">${report.scene}</p>
+        ${report.event.extra ? `<p>${report.event.extra}</p>` : ''}
+        <p><b>${report.event.name}</b> · ${report.event.outcome}</p>
+        ${report.event.estate ? `<p>${report.event.estate}</p>` : ''}
+        ${missed ? `<p class="small muted">未接受的合適選項</p><ul class="review-items">${missed}</ul>`
+          : '<p class="small muted">已選出這階段的兩項優先選擇。</p>'}
+        <details class="mt-3"><summary>查看這階段所有選項</summary>
+          <div class="details-body">${listCards(report.stage, report.decisions, report.locked, report.undrawn)}</div>
+        </details>
+      </div>
+    </details>`;
+  }
+
+  function reportPanel() {
+    const result = scoreFor(game);
+    return `<div class="report">
+      ${stageArt(80, '80 歲 · 理財成績表', result.rank, result.detail)}
+      <div class="result-grid">
+        <section class="panel"><h3>理財得分 <span class="report-score">${result.score} / 100</span></h3>
+          <div class="final-stats">${meters()}</div>
+          <p class="small muted mt-3">生活水平佔 45%、財務保障佔 25%、退休儲備佔 30%。</p>
+          <p class="small muted mt-1">人生成績累積了你作出的決定和其後發生的事件。</p>
+        </section>
+        <section class="panel"><h3>各階段回顧</h3><div class="report-list">
+          ${game.reports.map(reportDetails).join('')}
+        </div></section>
+      </div>
+      <section class="panel quiz"><h3>DSE 快速溫習</h3>
+        ${QUIZ.map((item, index) => `<fieldset class="quiz-item"><legend>${index + 1}. ${item.question}</legend>
+          ${item.answers.map((answer, choice) => `<label class="quiz-option"><input type="radio" name="quiz-${index}" value="${choice}" data-quiz="${index}"><span>${answer}</span></label>`).join('')}
+          <p class="quiz-result small" id="quiz-feedback-${index}" role="status"></p></fieldset>`).join('')}
+      </section>
+      <div class="actions"><button class="btn primary" id="replay" type="button">再玩一次</button><button class="btn" id="change-player" type="button">更換玩家</button></div>
+    </div>`;
+  }
+
+  function render(focusId) {
+    const previous = new Map([...gameArea.querySelectorAll('.meter')].map(bar => [bar.getAttribute('aria-label'), bar.getAttribute('aria-valuenow')]));
+    const done = game?.status === 'report';
+    timeline.innerHTML = STAGES.map((stage, index) => {
+      const current = !done && game?.stage === index;
+      const passed = done || (game && index < game.stage);
+      return `<li class="${current ? 'current' : passed ? 'passed' : ''}" ${current ? 'aria-current="step"' : ''}><span class="rail-age">${stage.age} 歲${passed ? ' ✓' : ''}</span> ${stage.short}</li>`;
+    }).join('');
+
+    if (!game) gameArea.innerHTML = startPanel();
+    else if (done) gameArea.innerHTML = reportPanel();
+    else {
+      const config = STAGES[game.stage];
+      const content = game.status === 'choice' ? decisionPanel() : game.status === 'review' ? reviewPanel() : eventPanel(game.reports.at(-1));
+      gameArea.innerHTML = `${stageArt(config.age, `第 ${game.stage + 1} / ${STAGES.length} 階段 · ${config.age} 歲`, config.name, game.scene)}
+        <div class="board">${sidePanel()}<div class="play">${content}</div></div>`;
+    }
+    for (const bar of gameArea.querySelectorAll('.meter')) {
+      const oldValue = previous.get(bar.getAttribute('aria-label'));
+      const updatedValue = bar.getAttribute('aria-valuenow');
+      if (oldValue === undefined || oldValue === updatedValue) continue;
+      const fill = bar.firstElementChild;
+      fill.style.width = `${oldValue}%`;
+      requestAnimationFrame(() => requestAnimationFrame(() => { fill.style.width = `${updatedValue}%`; }));
+    }
+    if (focusId) document.getElementById(focusId)?.focus();
+  }
+
+  function announce(message) { live.textContent = message; }
+
+  function commit(card, take, method = 'single', risk) {
+    if (!decide(game, card, take, { risk, method })) return;
+    if (dialog.open) dialog.close();
+    pending = null;
+    render(game.status === 'choice' ? 'current-card' : 'round-heading');
+    const rewards = game.status === 'review' ? game.decisions
+      .filter(item => item.take && item.card.fit === 'good')
+      .map(item => `「${item.card.name}」${suitableChoiceFeedback(game.stage)}。`).join(' ') : '';
+    announce([game.feedback, rewards, `剩餘 ${game.choices} 次人生選擇，本階段尚可接受 ${slots(game)} 張。`].filter(Boolean).join(' '));
+  }
+
+  function showPower() {
+    if (!availablePower(game)) return;
+    pending = null;
+    dialog.innerHTML = `<h2 id="dialog-title" class="text-xl font-bold" tabindex="-1">5個任你揀</h2>
+      <p class="muted small mt-1">選一張接受，使用 1 次人生選擇及 1 個階段名額。有剩餘名額時，仍可逐一考慮其他選項。</p>
+      <div class="modal-stack">${game.queue.slice(0, 5).map((card, index) => `<button type="button" class="pick" data-pick="${index}"><span aria-hidden="true">${card.icon}</span><span><b>${card.name}</b></span></button>`).join('')}</div>
+      <button type="button" class="btn" id="cancel-dialog">返回</button>`;
+    if (!dialog.open) dialog.showModal();
+    document.getElementById('dialog-title').focus();
+  }
+
+  function showPlanning() {
+    if (!availablePlanning(game)) return;
+    pending = null;
+    const decisions = new Map(game.decisions.map(item => [item.card, item.take]));
+    dialog.innerHTML = `<h2 id="dialog-title" class="text-xl font-bold" tabindex="-1">理財規劃</h2>
+      <p class="muted small mt-1">選一張接受，包括曾略過或未抽中的選項。確認後使用 1 張理財規劃卡、1 次人生選擇和 1 個階段名額。</p>
+      <div class="modal-stack">${game.stageCards.map((card, index) => {
+        const accepted = decisions.get(card);
+        const label = accepted ? '已接受' : accepted === false ? '曾略過' : '';
+        return `<button type="button" class="pick" data-plan-pick="${index}" ${accepted ? 'disabled' : ''}>
+          <span aria-hidden="true">${card.icon}</span><span><b>${card.name}</b>${label ? `<span class="small muted"> · ${label}</span>` : ''}</span></button>`;
+      }).join('')}</div>
+      <button type="button" class="btn" id="cancel-dialog">返回</button>`;
+    if (!dialog.open) dialog.showModal();
+    document.getElementById('dialog-title').focus();
+  }
+
+  function planTake(card, method = 'single') {
+    if (!card.invest) {
+      commit(card, true, method);
+      return;
+    }
+    pending = { card, method };
+    dialog.innerHTML = `<form id="risk-form"><h2 id="dialog-title" class="text-xl font-bold" tabindex="-1">為這筆資金選擇風險</h2>
+      <p class="small muted mt-1">${card.name} · ${game.stage >= 4 ? '距離動用退休金的時間較短，留意市場波動。' : '想想何時需要動用這筆資金。'}</p>
+      <div class="modal-stack">${RISKS.map(risk => `<label class="risk-detail"><input type="radio" name="risk" value="${risk.id}" required><span><b>${risk.name}</b><span class="small muted">${risk.detail}</span></span></label>`).join('')}</div>
+      <div class="actions"><button class="btn primary" type="submit">確認接受</button><button class="btn" type="button" id="risk-back">返回</button></div></form>`;
+    if (!dialog.open) dialog.showModal();
+    document.getElementById('dialog-title').focus();
+  }
+
+  dialog.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button || button.disabled) return;
+    if (button.dataset.pick !== undefined) planTake(game.queue[Number(button.dataset.pick)], 'power');
+    else if (button.dataset.planPick !== undefined) planTake(game.stageCards[Number(button.dataset.planPick)], 'planning');
+    else if (button.id === 'risk-back' && pending?.method === 'power') showPower();
+    else if (button.id === 'risk-back' && pending?.method === 'planning') showPlanning();
+    else if (button.id === 'cancel-dialog' || button.id === 'risk-back') dialog.close();
+  });
+
+  dialog.addEventListener('submit', event => {
+    event.preventDefault();
+    if (pending) commit(pending.card, true, pending.method, new FormData(event.target).get('risk'));
+  });
+  dialog.addEventListener('close', () => { if (!dialog.open) pending = null; });
+
+  function startGame(playerName) {
+    game = newGame(playerName);
+    render('stage-title');
+    announce(`${playerName}，你的理財人生由 22 歲開始。`);
+  }
+
+  gameArea.addEventListener('submit', event => {
+    if (event.target.id !== 'player-form') return;
+    event.preventDefault();
+    const playerName = new FormData(event.target).get('playerName').trim();
+    if (!playerName) {
+      document.getElementById('name-error').textContent = '請輸入你的姓名。';
+      document.getElementById('player-name').focus();
+      return;
+    }
+    startGame(playerName);
+  });
+
+  gameArea.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    switch (button.id) {
+      case 'take': planTake(game.queue[0]); break;
+      case 'skip': commit(game.queue[0], false); break;
+      case 'open-power': showPower(); break;
+      case 'open-planning': showPlanning(); break;
+      case 'resolve': finishStage(game); render('round-heading'); break;
+      case 'advance': {
+        const bonus = game.nextStageChoices;
+        advance(game);
+        render('stage-title');
+        if (bonus) announce(`上一階段的獎勵已入帳，可多用 ${bonus} 次人生選擇。`);
+        break;
+      }
+      case 'replay': startGame(game.playerName); break;
+      case 'change-player': game = null; render('player-name'); announce('請輸入新玩家的姓名。'); break;
+    }
+  });
+
+  gameArea.addEventListener('change', event => {
+    if (event.target.dataset.quiz === undefined) return;
+    const index = Number(event.target.dataset.quiz);
+    const item = QUIZ[index];
+    const correct = Number(event.target.value) === item.correct;
+    const feedback = document.getElementById(`quiz-feedback-${index}`);
+    feedback.classList.toggle('wrong', !correct);
+    feedback.textContent = correct ? `答對。${item.why}` : `再試一次。留意題目交代的需要及人生階段。`;
+  });
+
+  render();
+  </script>
+</body>
+</html>
